@@ -1,14 +1,39 @@
-# GitHub Projects Issue Sync
+<p align="center">
+  <img src="docs/assets/logo.svg" alt="GitHub Projects Issue Sync logo" width="200"/>
+</p>
 
-![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207-5391FE?logo=powershell&logoColor=white)
-![GitHub CLI](https://img.shields.io/badge/GitHub%20CLI-required-24292f?logo=github&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+<h1 align="center">GitHub Projects Issue Sync</h1>
 
-Import open issues from all your personal public and private GitHub repositories into a single GitHub Project, with separate views for each repository visibility.
+<p align="center">
+  <strong>All your GitHub issues. One project. Two organized views.</strong>
+</p>
+
+<p align="center">
+  <a href="https://learn.microsoft.com/powershell/">
+    <img src="https://img.shields.io/badge/PowerShell-5.1%20%7C%207-5391FE?logo=powershell&amp;logoColor=white" alt="PowerShell 5.1 and 7"/>
+  </a>
+  <a href="https://cli.github.com/">
+    <img src="https://img.shields.io/badge/GitHub%20CLI-required-24292f?logo=github&amp;logoColor=white" alt="GitHub CLI required"/>
+  </a>
+  <a href="./sync-github-projects.ps1">
+    <img src="https://img.shields.io/badge/version-1.0.0-blue" alt="Script version 1.0.0"/>
+  </a>
+  <a href="https://github.com/lgg/github-projects-issue-sync/commits/master">
+    <img src="https://img.shields.io/github/last-commit/lgg/github-projects-issue-sync" alt="Last commit"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#full-copy-and-paste-script">Copy script</a> ·
+  <a href="./sync-github-projects.ps1">Download script</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#troubleshooting">Troubleshooting</a>
+</p>
+
+> Import open issues from all your personal public and private GitHub repositories into a single GitHub Project, with separate views for each repository visibility.
 
 No hardcoded account names, project IDs or repository lists. Run the same script whenever you want to refresh your project.
-
-[Quick start](#quick-start) · [Full copy-and-paste script](#full-copy-and-paste-script) · [Download script](./sync-github-projects.ps1) · [Troubleshooting](#troubleshooting)
 
 ## Features
 
